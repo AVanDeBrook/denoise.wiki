@@ -1,5 +1,11 @@
 If the build tools for this project have been installed through the distro's package manager, the build process should be fairly straightforward.
 
+# Clone Project
+Use the following to clone the project from the linux-build branch:
+```bash
+git clone -b linux-build https://github.com/AVanDeBrook/denoise.git && cd denoise
+```
+
 # Configure Project
 `cmake` is used to configure the project.
 
