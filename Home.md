@@ -1,6 +1,6 @@
 Build Tool Installation and Set Up:
 * [CMake](https://github.com/AVanDeBrook/denoise/wiki/CMake-Installation)
-* [Ninja]()
+* [Ninja](https://github.com/AVanDeBrook/denoise/wiki/Ninja-Installation)
 
 Windows Set Up Instructions:
 * [Dependencies Installation & Set-Up](https://github.com/AVanDeBrook/denoise/wiki/Windows-Dependencies)
