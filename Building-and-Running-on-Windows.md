@@ -1,5 +1,11 @@
 Assuming the build tools and dependencies have been set up correctly, the process of building and running the program is very simple.
 
+# Clone Project
+Clone the project from the master branch using the following:
+```
+git clone https://github.com/AVanDeBrook/denoise.git && cd denoise
+```
+
 # Configure Project
 `cmake` is used to configure the project (i.e. find a compiler, generate build files, etc.).
 
