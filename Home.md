@@ -7,5 +7,5 @@ Windows Set Up Instructions:
 * [Building and Running](https://github.com/AVanDeBrook/denoise/wiki/Building-and-Running-on-Windows)
 
 Linux Set Up Instructions:
-* [Dependencies Installation & Set-Up]()
+* [Dependencies Installation & Set-Up](https://github.com/AVanDeBrook/denoise/wiki/Linux-Dependencies)
 * [Building and Running]()
