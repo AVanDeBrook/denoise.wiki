@@ -1,4 +1,3 @@
-# Dependencies
 The Windows build of this program depends on the following libraries:
 * [NVIDIA Audio Effects SDK](https://www.nvidia.com/en-us/geforce/broadcasting/broadcast-sdk/resources/) - Used for applying audio effects
 * [Windows Version of the sndfile Library](https://github.com/libsndfile/libsndfile/releases/) - Used for reading and writing sound files
