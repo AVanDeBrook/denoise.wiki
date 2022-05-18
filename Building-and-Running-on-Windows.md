@@ -21,7 +21,7 @@ Ninja is usually invoked in the directory in which the build files are present (
 After a successful build, the executable will be in the `build\source\denoise` directory (unless modified).
 
 # Running
-To run the project, simple execute the binary (preferably from command line):
+To run the project, simply execute the binary (preferably from command line):
 ```
 build\source\denoise
 ```
