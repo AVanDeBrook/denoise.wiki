@@ -9,3 +9,5 @@ Windows Set Up Instructions:
 Linux Set Up Instructions:
 * [Dependencies Installation & Set-Up](https://github.com/AVanDeBrook/denoise/wiki/Linux-Dependencies)
 * [Building and Running](https://github.com/AVanDeBrook/denoise/wiki/Building-and-Running-on-Linux)
+
+[NVAFX API and Implementation Notes](https://drive.google.com/file/d/1UhupgQkLV7gTBpiBoRdJ3Y6DC-aNRCVi/view?usp=sharing) (updates as my tablet syncs with Google Drive)
